@@ -3,76 +3,138 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Clínica Ejemplo Podológica · Podología en Ciudad Ejemplo</title>
-<meta name="description" content="Clínica Ejemplo Podológica en Ciudad Ejemplo: diagnóstico, uñas, callos y plantillas. Pide cita previa.">
+<title>Clínica Ejemplo Podológica · Demostración con datos ficticios</title>
+<meta name="description" content="Demostración de web para clínica de podología. Datos ficticios.">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div style="background:#1f2e2b;color:#fff;text-align:center;padding:.5rem;font-size:.85rem">DEMOSTRACIÓN · DATOS FICTICIOS</div>
+
+<div class="aviso-demo" role="note">DEMOSTRACIÓN · DATOS FICTICIOS · NO ES UNA CLÍNICA REAL</div>
 
 <a class="saltar" href="#contenido">Ir al contenido</a>
 
 <header class="cabecera">
   <div class="envoltorio cabecera-interior">
-    <a class="marca" href="#inicio">Clínica Ejemplo Podológica</a>
-    <a class="boton boton-principal" href="tel:+34000000000">Llamar</a>
+    <a class="marca" href="#inicio">Clínica Ejemplo <span>Podológica</span></a>
+    <nav class="menu" aria-label="Principal">
+      <a href="#sintomas">Síntomas</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#reservar">Reservar</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="boton boton-pequeno" href="tel:+34000000000">Llamar</a>
   </div>
 </header>
 
 <main id="contenido">
 
-  <section class="inicio" id="inicio">
-    <div class="envoltorio">
-      <p class="etiqueta">Podología · Ciudad Ejemplo</p>
-      <h1>Podología de ejemplo para una web de clínica</h1>
-      <p class="entradilla">Demostración con datos ficticios. Sustitúyelos por los datos reales de la clínica antes de publicar.</p>
-      <div class="acciones">
-        <a class="boton boton-principal" href="tel:+34000000000">Llamar para pedir cita · 000 000 000</a>
-        <a class="boton boton-secundario" href="#servicios">Ver servicios</a>
+  <section class="hero" id="inicio">
+    <div class="envoltorio hero-grid">
+      <div class="hero-texto">
+        <p class="etiqueta">Podología · Ciudad Ejemplo</p>
+        <h1>Tus pies, <em>revisados</em> con calma</h1>
+        <p class="entradilla">Diagnóstico claro, tratamiento adecuado a cada caso y una cita que puedes pedir en un minuto.</p>
+        <div class="acciones">
+          <a class="boton boton-principal" href="#reservar">Reservar cita</a>
+          <a class="boton boton-secundario" href="#sintomas">¿Qué te pasa?</a>
+        </div>
       </div>
-      <figure class="foto-principal">
-        <img src="assets/foto-principal.svg" width="800" height="600" alt="Ilustración genérica de un pie sobre una línea de paso">
+      <figure class="hero-ilustracion" aria-hidden="true">
+        <svg viewBox="0 0 320 380" role="presentation">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d9eadb"/><stop offset="1" stop-color="#f6efe4"/></linearGradient>
+          </defs>
+          <rect width="320" height="380" rx="28" fill="url(#g1)"/>
+          <path d="M40 300 C 110 250, 170 330, 240 290 S 300 250, 296 280" fill="none" stroke="#c9bfb1" stroke-width="3" stroke-dasharray="6 10" stroke-linecap="round"/>
+          <path class="pie-svg" d="M170 70c-40 0-58 36-58 80 0 36 12 62 12 92 0 48-36 68-36 118 0 30 20 50 52 50 50 0 60-46 58-82-2-38-8-66-8-100 0-54 24-72 24-108 0-16-12-50-44-50z" fill="#4f6e56"/>
+          <g fill="#4f6e56" opacity=".85"><circle cx="212" cy="96" r="15"/><circle cx="176" cy="78" r="11"/><circle cx="146" cy="84" r="9"/><circle cx="124" cy="100" r="7"/></g>
+        </svg>
       </figure>
+    </div>
+  </section>
+
+  <section class="sintomas" id="sintomas" aria-labelledby="sintomas-titulo">
+    <div class="envoltorio">
+      <p class="etiqueta">Empieza por lo que notas</p>
+      <h2 id="sintomas-titulo">¿Qué te preocupa?</h2>
+      <div class="chips" role="group" aria-label="Síntomas">
+        <button class="chip" type="button" data-sintoma="correr">Dolor al caminar o correr</button>
+        <button class="chip" type="button" data-sintoma="una">Uña clavada o dura</button>
+        <button class="chip" type="button" data-sintoma="callo">Callos o durezas</button>
+        <button class="chip" type="button" data-sintoma="nino">Es para mi hijo o hija</button>
+        <button class="chip" type="button" data-sintoma="plantilla">Molestia al pisar</button>
+      </div>
+      <div class="respuesta" id="respuesta" aria-live="polite">
+        <p>Elige una opción y te contamos qué solemos revisar. Es orientativo: el diagnóstico se hace en consulta.</p>
+      </div>
     </div>
   </section>
 
   <section class="servicios" id="servicios" aria-labelledby="servicios-titulo">
     <div class="envoltorio">
       <p class="etiqueta">Servicios</p>
-      <h2 id="servicios-titulo">Qué tratamos</h2>
-      <ul class="lista-servicios">
-        <li>
-          <h3>Diagnóstico de la pisada</h3>
-          <p>Revisión inicial y explicación del plan de tratamiento.</p>
-        </li>
-        <li>
-          <h3>Uñas y callos</h3>
-          <p>Tratamiento según el diagnóstico de cada caso.</p>
-        </li>
-        <li>
-          <h3>Plantillas a medida</h3>
-          <p>Valoración y diseño según la necesidad de cada persona.</p>
-        </li>
+      <h2 id="servicios-titulo">Qué hacemos</h2>
+      <ul class="tarjetas">
+        <li class="tarjeta"><h3>Diagnóstico de la pisada</h3><p>Revisión inicial y explicación del plan de tratamiento, sin prisas.</p></li>
+        <li class="tarjeta"><h3>Uñas y callos</h3><p>Tratamiento de uñas, callosidades y durezas según el caso.</p></li>
+        <li class="tarjeta"><h3>Plantillas a medida</h3><p>Valoración y diseño según la necesidad de cada persona.</p></li>
+        <li class="tarjeta"><h3>Podología infantil</h3><p>Revisión del pie en niños y niñas, con explicación a la familia.</p></li>
       </ul>
+    </div>
+  </section>
+
+  <section class="reservar" id="reservar" aria-labelledby="reservar-titulo">
+    <div class="envoltorio reservar-grid">
+      <div>
+        <p class="etiqueta">Reserva (simulada)</p>
+        <h2 id="reservar-titulo">Elige día y hora</h2>
+        <p>En la versión real, la cita llega a la clínica por WhatsApp o por el sistema de agenda. Aquí solo se simula.</p>
+        <form class="formulario-reserva" id="formReserva">
+          <label>Servicio
+            <select name="servicio" required>
+              <option value="Diagnóstico de la pisada">Diagnóstico de la pisada</option>
+              <option value="Uñas y callos">Uñas y callos</option>
+              <option value="Plantillas a medida">Plantillas a medida</option>
+              <option value="Podología infantil">Podología infantil</option>
+            </select>
+          </label>
+          <label>Día
+            <select name="dia" required>
+              <option value="lunes">Lunes</option>
+              <option value="martes">Martes</option>
+              <option value="miércoles">Miércoles</option>
+              <option value="jueves">Jueves</option>
+              <option value="viernes">Viernes</option>
+            </select>
+          </label>
+          <label>Hora
+            <select name="hora" required>
+              <option value="10:00">10:00</option>
+              <option value="11:30">11:30</option>
+              <option value="16:30">16:30</option>
+              <option value="18:00">18:00</option>
+            </select>
+          </label>
+          <button class="boton boton-principal" type="submit">Ver mensaje de WhatsApp (simulado)</button>
+        </form>
+      </div>
+      <div class="vista-whatsapp" id="vistaWhatsapp" aria-live="polite">
+        <p class="etiqueta">Vista previa</p>
+        <p class="burbuja">Elige servicio, día y hora y pulsa el botón. Aquí verás el mensaje que se enviaría.</p>
+        <p class="nota-simulada">Simulación: no se envía nada a ningún número.</p>
+      </div>
     </div>
   </section>
 
   <section class="contacto" id="contacto" aria-labelledby="contacto-titulo">
     <div class="envoltorio">
-      <p class="etiqueta">Contacto y cita</p>
-      <h2 id="contacto-titulo">Pide tu cita previa</h2>
+      <p class="etiqueta">Contacto</p>
+      <h2 id="contacto-titulo">Dónde estamos</h2>
       <ul class="datos">
-        <li><span>Teléfono</span><a href="tel:+34000000000">000 000 000</a></li>
-        <li><span>Dirección</span>Calle Ejemplo, 1, 00000 Ciudad Ejemplo</li>
+        <li><span>Teléfono</span><a href="tel:+34000000000">000 000 000</a> <small>(ficticio)</small></li>
+        <li><span>Dirección</span>Calle Ejemplo, 1 · 00000 Ciudad Ejemplo</li>
         <li><span>Horario</span>Lunes a viernes, horario de ejemplo</li>
       </ul>
-      <!-- PENDIENTE: el formulario se activa solo cuando haya un servicio de envío configurado. -->
-      <form class="formulario" action="" method="POST" hidden>
-        <label>Nombre <input type="text" name="nombre" autocomplete="name" required></label>
-        <label>Teléfono <input type="tel" name="telefono" autocomplete="tel" required></label>
-        <label class="consentimiento"><input type="checkbox" name="privacidad" required> He leído la <a href="privacidad.html">política de privacidad</a> y acepto que traten mis datos para gestionar mi cita.</label>
-        <button type="submit" class="boton boton-principal">Enviar solicitud</button>
-      </form>
     </div>
   </section>
 
@@ -80,7 +142,7 @@
 
 <footer class="pie">
   <div class="envoltorio pie-interior">
-    <p>© 2026 Titular ficticio · Ciudad Ejemplo</p>
+    <p>© 2026 Clínica Ejemplo Podológica · Demostración</p>
     <nav aria-label="Información legal">
       <a href="aviso-legal.html">Aviso legal</a>
       <a href="privacidad.html">Privacidad</a>
@@ -88,5 +150,8 @@
   </div>
 </footer>
 
+<a class="barra-movil" href="tel:+34000000000">Llamar para pedir cita · 000 000 000 (ficticio)</a>
+
+<script src="app.js"></script>
 </body>
 </html>
