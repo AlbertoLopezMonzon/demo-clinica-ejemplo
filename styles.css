@@ -1,0 +1,83 @@
+/* Plantilla genérica de web para clínicas sanitarias locales.
+   Sin fuentes externas, sin scripts y sin datos de ningún cliente. */
+
+:root {
+  --papel: #faf7f2;
+  --tinta: #1f2e2b;
+  --tinta-suave: #4b5c56;
+  --verde: #4f6e56;
+  --verde-claro: #e3ece4;
+  --linea: #dcd3c8;
+  --radio: 6px;
+  --ancho: 1080px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--papel);
+  color: var(--tinta);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+h1, h2, h3 { line-height: 1.15; margin: 0 0 .5em; color: var(--tinta); }
+h1 { font-size: clamp(2rem, 5vw, 3.2rem); }
+h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); }
+h3 { font-size: 1.15rem; }
+p { margin: 0 0 1em; color: var(--tinta-suave); }
+a { color: var(--verde); }
+
+.envoltorio { max-width: var(--ancho); margin: 0 auto; padding: 0 1.25rem; }
+
+.saltar {
+  position: absolute; left: .75rem; top: -4rem; z-index: 10;
+  background: var(--tinta); color: #fff; padding: .6rem .9rem;
+}
+.saltar:focus { top: .75rem; }
+
+.cabecera { border-bottom: 1px solid var(--linea); background: var(--papel); position: sticky; top: 0; z-index: 5; }
+.cabecera-interior { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-top: .9rem; padding-bottom: .9rem; }
+.marca { font-weight: 700; color: var(--tinta); text-decoration: none; }
+
+.boton {
+  display: inline-block; padding: .8rem 1.2rem; border-radius: var(--radio);
+  font: inherit; font-weight: 600; text-decoration: none; border: 1px solid transparent; cursor: pointer;
+}
+.boton-principal { background: var(--verde); color: #fff; }
+.boton-principal:hover { background: var(--tinta); }
+.boton-secundario { border-color: var(--linea); color: var(--tinta); background: transparent; }
+.boton:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid var(--verde); outline-offset: 3px; }
+
+.inicio { padding: 3.5rem 0 2.5rem; }
+.etiqueta { font-size: .8rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--verde); margin-bottom: .6rem; }
+.entradilla { font-size: 1.1rem; max-width: 40rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1.5rem 0 2rem; }
+.foto-principal { margin: 0; }
+.foto-principal img { width: 100%; height: auto; display: block; border-radius: var(--radio); border: 1px solid var(--linea); }
+
+.servicios { padding: 3rem 0; background: var(--verde-claro); }
+.lista-servicios { list-style: none; padding: 0; margin: 1.5rem 0 0; display: grid; gap: 1rem; grid-template-columns: 1fr; }
+.lista-servicios li { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.25rem; }
+.lista-servicios p { margin: 0; }
+
+.contacto { padding: 3rem 0 3.5rem; }
+.datos { list-style: none; padding: 0; margin: 1.5rem 0; display: grid; gap: .75rem; }
+.datos li { display: grid; gap: .1rem; border-bottom: 1px solid var(--linea); padding-bottom: .6rem; }
+.datos span { font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--verde); }
+.formulario { display: grid; gap: .9rem; max-width: 28rem; margin-top: 1.5rem; }
+.formulario[hidden] { display: none; }
+.formulario label { display: grid; gap: .3rem; color: var(--tinta); font-weight: 600; }
+.formulario input[type="text"], .formulario input[type="tel"] { font: inherit; padding: .6rem; border: 1px solid var(--linea); border-radius: var(--radio); }
+.consentimiento { display: flex !important; gap: .5rem; align-items: flex-start; font-weight: 400 !important; color: var(--tinta-suave) !important; }
+
+.pie { border-top: 1px solid var(--linea); padding: 1.5rem 0; font-size: .9rem; }
+.pie-interior { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem; }
+.pie nav { display: flex; gap: 1rem; }
+.pie a { color: var(--tinta-suave); }
+
+@media (min-width: 760px) {
+  .lista-servicios { grid-template-columns: repeat(3, 1fr); }
+  .inicio { padding: 4.5rem 0 3.5rem; }
+}

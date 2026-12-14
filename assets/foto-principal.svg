@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Ilustración genérica de un pie sobre una línea de paso">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e3ece4"/>
+      <stop offset="1" stop-color="#f4efe7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#fondo)"/>
+  <path d="M60 440 C 220 360, 320 500, 470 400 S 680 330, 760 380" fill="none" stroke="#dcd3c8" stroke-width="3" stroke-dasharray="6 12" stroke-linecap="round"/>
+  <g fill="#4f6e56" opacity=".85">
+    <path d="M400 150c-42 0-62 40-62 88 0 40 12 70 12 104 0 54-40 76-40 132 0 34 22 56 58 56 56 0 66-52 64-92-2-42-8-74-8-112 0-60 26-80 26-120 0-18-14-56-50-56z"/>
+    <circle cx="470" cy="112" r="16"/><circle cx="428" cy="92" r="12"/><circle cx="388" cy="96" r="10"/><circle cx="360" cy="112" r="8"/>
+  </g>
+</svg>
